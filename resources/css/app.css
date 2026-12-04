@@ -1,9 +1,42 @@
-@import 'tailwindcss';
-@import 'bootstrap/dist/css/bootstrap.min.css';
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+@import "../../node_modules/bootstrap/dist/css/bootstrap.min.css";
+@import "../../node_modules/bootstrap-icons/font/bootstrap-icons.css";
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+html,
+body {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.bg-orange {
+    background-color: #ff6600 !important;
+    color: #ffffff !important;
+}
+
+.text-orange {
+    color: #ff6600 !important;
+}
+
+.btn-orange {
+    background-color: #ff6600 !important;
+    color: #ffffff !important;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-orange:hover,
+.btn-orange:focus {
+    background-color: #e55c00 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 15px rgba(255, 102, 0, 0.4);
 }

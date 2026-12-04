@@ -34,6 +34,12 @@
                         <i class="bi bi-headset me-1"></i> Kontak Kami
                     </a>
                 </li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.dashboard') }}" 
+                       class="nav-link px-3 py-2 fw-semibold rounded-3 {{ request()->is('admin*') ? 'bg-orange text-white' : 'text-white hover-orange' }}">
+                        <i class="bi bi-shield-lock me-1"></i> Admin
+                    </a>
+                </li>
             </ul>
         </nav>
 
