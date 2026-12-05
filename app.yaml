@@ -1,5 +1,0 @@
-name: nico-27trans
-type: php
-jobs:
-  after_deploy:
-    command: php artisan migrate --seed --force
