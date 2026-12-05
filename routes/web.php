@@ -1,5 +1,6 @@
 <?php
 
+use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Schema;
 use App\Http\Controllers\BusController;
@@ -14,6 +15,12 @@ use App\Models\CompanyProfile;
 use App\Models\Gallery;
 use App\Models\Service;
 use App\Models\User;
+
+// Route sementara migrasi & seeder (hapus lagi setelah selesai)
+Route::get('/run-migrate-27trans-Rahasia123', function () {
+    Artisan::call('migrate', ['--seed' => true, '--force' => true]);
+    return '<pre>' . Artisan::output() . '</pre>';
+});
 
 // Halaman Publik
 Route::get('/', function () {
